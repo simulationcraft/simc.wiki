@@ -45,6 +45,12 @@ All options are player scoped unless otherwise noted.
 | thewarwithin.fury_of_the_stormrook_pickup_stddev            | 0.75    | 0 - 1  | Percent
 | thewarwithin.mereldars_toll_ally_trigger_chance             | 0.7     | 0 - 1  | Percent
 | thewarwithin.sureki_zealots_insignia_rppm_multiplier        | 0.9     | 0 - 1  | Percent
+| thewarwithin.windsingers_passive_stat                       |         | haste, mastery, critical_strike, versatility | When empty, will use highest secondary stat on your gear at the start of the sim
+| thewarwithin.estimate_roaring_warqueens_citrine             | false   |
+| thewarwithin.force_estimate_skippers_group_benefit          | false   |
+| thewarwithin.personal_estimate_skippers_group_benefit       | false   |
+| thewarwithin.estimate_skippers_group_benefit                | true    |
+| thewarwithin.estimate_skippers_group_members                | 4       | 0-999
 
 ## Dragonflight
 
