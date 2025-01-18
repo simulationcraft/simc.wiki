@@ -165,6 +165,7 @@ For every buff/debuff, the available properties are:
 * _down_ is 0 when the debuff currently exists and is active, 1 otherwise.
 * _stack_ is the number of stacks of this buff.
 * _max\_stack_ is the maximum possible stack size of this buff.
+* _at\_max\_stack_ is 1 when the buff is at maximum stacks
 * _stack\_pct_ returns 100 `*` _stack_ `/` _max\_stack_.
 * _react_ is the number of stacks of this buff, taking into account your reaction time, as specified through **reaction\_time**. If you specified 0.5s, the returned value will be the number of stacks there were 0.5s ago.
 * _value_ is the buff's value. For a 1200 spell power buff, for example, it will  be 1200.
