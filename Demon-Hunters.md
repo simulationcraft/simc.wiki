@@ -43,14 +43,12 @@ All soul fragment expressions can be modified via filters in the form `soul_frag
 ### General
 
 * **delayed_aa_out_of_range**: An auto-attack was delayed due to the player being outside of melee range of the target.
-* **delayed_aa_cast**: An auto-attack was delayed due to the player casting a spell.
-* **delayed_aa_channel**: An auto-attack was delayed due to the player channeling a spell.
 * **soul_fragment_greater**: A greater soul fragment was consumed.
-* **soul_fragment_lesser**: A lesser soul fragment was consumed.
 * **soul_fragment_greater_demon**: A greater demon soul fragment was consumed.
 * **soul_fragment_empowered_demon**: An empowered (Fodder to the Flame) demon soul was consumed.
+* **soul_fragment_lesser**: A lesser soul fragment was consumed.
 * **felblade_reset**: Felblade's cooldown was reset. 
-* **relentless_pursuit**: The Hunt's cooldown was reduced due to an enemy dying with the DoT active.
+* **soul_fragment_from_soul_sigils**: A lesser soul fragment was created from Soul Sigils.
 
 ### Havoc
 
@@ -60,10 +58,10 @@ All soul fragment expressions can be modified via filters in the form `soul_frag
 * **annihilation_in_essence_break**: Annihilation was used during Essence Break.
 * **blade_dance_in_essence_break**: Blade Dance was used during Essence Break.
 * **death_sweep_in_essence_break**: Death Sweep was used during Essence Break.
-* **chaos_strike_in_serrated_glaive**: Chaos strike was used during  Serrated Glaive.
-* **annihilation_in_serrated_glaive**: Annihilation was used during  Serrated Glaive.
-* **eye_beam_tick_in_serrated_glaive**: An Eye Beam tick occurred during Serrated Glaive.
-* **shattered_destiny**: The cooldown of Metamorphosis was reduced by Shattered Destiny.
+* **chaos_strike_in_serrated_glaive**: Chaos Strike was used during Serrated Glaive.
+* **annihilation_in_serrated_glaive**: Annihilation was used during Serrated Glaive.
+* **throw_glaive_in_serrated_glaive**: Throw Glaive was used during Serrated Glaive.
+* **shattered_destiny**: The duration of Metamorphosis was extended by Shattered Destiny.
 * **eye_beam_canceled**: Eye Beam was canceled early.
 
 ### Vengeance
@@ -73,4 +71,24 @@ All soul fragment expressions can be modified via filters in the form `soul_frag
 * **soul_fragment_from_shear**: A soul fragment was spawned from Shear.
 * **soul_fragment_from_fracture**: A soul fragment was spawned from Fracture.
 * **soul_fragment_from_fallout**: A soul fragment was spawned from Fallout.
+* **soul_fragment_from_sigil_of_spite**: A soul fragment was spawned from Sigil of Spite.
 * **soul_fragment_from_meta**: An additional soul fragment was spawned from Shear or Fracture during Metamorphosis.
+* **soul_fragment_from_bulk_extraction**: A soul fragment was spawned from Bulk Extraction.
+
+### Aldrachi Reaver
+
+* **soul_fragment_from_aldrachi_tactics**: A soul fragment was spawned from Aldrachi Tactics.
+* **soul_fragment_from_wounded_quarry**: A soul fragment was spawned from Wounded Quarry.
+
+### Fel-scarred
+
+### Set Bonuses
+
+* **soul_fragment_from_vengeance_twws1_2pc**: A soul fragment was spawned from the TWW S1 Vengeance 2pc.
+* **metamorphosis_from_tww2_vengeance_2pc**: Metamorphosis was triggered by the TWW S2 Vengeance 2pc.
+* **the_hunt_reset_from_tww2_vengeance_4pc**: The Hunt's cooldown was reset by the TWW S2 Vengeance 4pc.
+* **the_hunt_reset_wasted_from_tww2_vengeance_4pc**: The cooldown reset on The Hunt from the TWW S2 Vengeance 4pc was wasted.
+* **winning_streak_drop_from_tww2_havoc_2pc**: Winning Streak! was dropped by casting Chaos Strike or Blade Dance from the TWW2 Havoc 2pc.
+* **winning_streak_drop_wasted_from_tww2_havoc_2pc**: Winning Streak! stack drop by casting Chaos Strike or Blade Dance from the TWW2 Havoc 2pc was wasted due to residual Winning Streak! having higher stacks than non-residual Winning Streak!.
+* **winning_streak_wasted_from_tww2_havoc_4pc**: Winning Streak! stacks from the TWW2 Havoc 4pc were wasted due to Necessary Sacrifice having higher stacks than Winning Streak!.
+* **necessary_sacrifice_wasted_from_tww2_havoc_4pc**: Potential Necessary Sacrifice stacks from the TWW2 Havoc 4pc were wasted due to Necessary Sacrifice having higher stacks than Winning Streak!.
