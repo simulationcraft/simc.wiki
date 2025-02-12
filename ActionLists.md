@@ -498,6 +498,7 @@ If you are using a sim that has raid events active, you can conditionally check 
 
 Current list of raid event types:
 * _adds_
+    * In a DungeonRoute sim, _adds_ will return the next pull event. E.g., _raid_event.adds.count_ will return how many adds are in the next pull
 * _move_enemy_
 * _casting_
 * _distraction_
