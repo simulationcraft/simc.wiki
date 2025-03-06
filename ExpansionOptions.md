@@ -21,6 +21,14 @@ All options are player scoped unless otherwise noted.
 | Option                                                          | Default | Range | Notes |
 | --------------------------------------------------------------- | ------- | ----- | ----- |
 
+### Season 2 Items
+
+| Option                                                      | Default | Range | Notes |
+| ----------------------------------------------------------- | ------- | ----- | ----- |
+| thewarwithin.mister_locknstalk_mode                         | dynamic | dynamic, single_target, aoe | Dynamic used single_target for 1 target, aoe for 2+ targets
+| thewarwithin.jastor_diamond_ally_stat                       | none    | none, haste, mastery, critical_strike, versatility | `none` will result in a random stat, can specify a single stat to reproduce a bug that existed during development
+
+
 ### Season 1 Items
 
 | Option                                                      | Default | Range | Notes |
