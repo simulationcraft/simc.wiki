@@ -42,7 +42,7 @@ All options are player scoped unless otherwise noted.
 | thewarwithin.carved_blazikon_wax_enter_light_stddev         | 1s      | 0s - 15s |
 | thewarwithin.carved_blazikon_wax_stay_in_light_duration     | 0s      | 0s - 15s | 
 | thewarwithin.carved_blazikon_wax_stay_in_light_stddev       | 0s      | 0s - 15s |
-| thewarwithin.signet_of_the_priory_party_stats               | 
+| thewarwithin.signet_of_the_priory_party_stats               | | | For example haste/haste/mastery/critical_strike
 | thewarwithin.signet_of_the_priory_party_use_cooldown        | 120s    | 120s - 240s |
 | thewarwithin.signet_of_the_priory_party_use_stddev          | 6s      | 0s - 120s |
 | thewarwithin.harvesters_edict_intercept_chance              | 0.2     | 0 - 1 | Percent
