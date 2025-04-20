@@ -26,6 +26,11 @@ All soul fragment expressions can be modified via filters in the form `soul_frag
 - **inactive**: The number of soul fragments which have been spawned but are not yet activated.
 - **total**: The total number of spawned soul fragments (active and inactive).
 
+### Havoc
+
+Havoc has the below expressions available:
+- **cooldown.bd_ds_shared.remains**: The remaining cooldown on Blade Dance / Death Sweep. The two spells share a cooldown.
+
 ## Special Actions
 
 * **pick_up_fragment**: Move to and consume a nearby Soul Fragment. Any if expression (if provided) will be evaluated at both the start of the movement and when reaching the fragment, which may result in the action being executed without a fragment being consumed. See action options section for more details on how to use this action.
