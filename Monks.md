@@ -28,129 +28,77 @@ monk.initial_chi=1
 
 Regular spells are not mentioned here, you just have to follow the standard [names formatting rules](TextualConfigurationInterface#Names_formatting).
 
-### _Keg Smash_
-The _keg\_smash_ action has one setting available.
-  1. The boolean _dizzying\_haze_ option (default: false) determines whether dizzying haze will be applied or not.
-```
- # Execute Keg Smash and apply Dizzying Haze
- actions+=/keg_smash,dizzying_haze=1
-```
-
 ## Buffs
 Regular buffs for this class are not mentioned here, you just have to follow the standard [names formatting rules](TextualConfigurationInterface#Names_formatting.md). Also, don't forget that set bonuses are added as buffs to a character. Buffs can be used in conditional expressions for actions, see [ActionLists#Buffs\_and\_debuffs](ActionLists#Buffs_and_debuffs).
 
 ## Debuffs
 Regular spells are not mentioned here, you just have to follow the standard [names formatting rules](TextualConfigurationInterface#Names_formatting).
 
-### _Mark of the Crane_
-The _debuff.mark\_of\_the\_crake_ is used by Windwalkers to see if the target has a Mark of the Crane debuff.
-
-The _spinning\_crane\_kick.count_ is used if you wish to see the total number of Mark of the Crane debuffs are currently on targets. For WoW API developers, Blizzard uses the "count" variable in the spell api to return the Spinning Crane Kick stack number. Hence the reason I used this permutation; for consistency sake.
-
-```
- actions+=/spinning_crane_kick,if=spinning_crane_kick.count>3
-```
-
-The _spinning\_crane\_kick.modifier_ is used if you wish to see the current Mark of the Crane multiplier.
-
-```
- actions+=/spinning_crane_kick,if=spinning_crane_kick.modifier>0.1
-```
-
-The _spinning\_crane\_kick.max_ is used to see if the Mark of the Crane stacks is at max stacks.
-
-```
- actions+=/spinning_crane_kick,if=spinning_crane_kick.max
-```
-
 ### _Stagger_
 Stagger is part of the Brewmaster active mitigation. Given how unique it is, there is a custom format for it.
 
-1. **Light Stagger** - This is any (Stagger tick damage / Current Player HP) that is below 3.5%
+**Light Stagger** - Returns true if current Stagger level is `light_stagger`.
 
   ```
  # Purify stagger if in Light Stagger or green stagger
- actions+=/purifying_brew,if=stagger.light
+ actions+=/purifying_brew,if=Stagger.light_stagger
   ```
-2. **Moderate Stagger** - This is any (Stagger tick damage / Current Player HP) that is between 3.5% and 6.5%
+**Moderate Stagger** - Returns true if current Stagger level is `moderate_stagger`.
 
   ```
  # Purify stagger if in Moderate Stagger or yellow stagger
- actions+=/purifying_brew,if=stagger.moderate
+ actions+=/purifying_brew,if=Stagger.moderate_stagger
   ```
-3. **Heavy Stagger** - This is any (Stagger tick damage / Current Player HP) that is over 6.5%
+**Heavy Stagger** - Returns true if current Stagger level is `heavy_stagger`.
 
   ```
  # Purify stagger if in Heavy Stagger or red stagger
- actions+=/purifying_brew,if=stagger.heavy
+ actions+=/purifying_brew,if=Stagger.heavy_stagger
   ```
-4. **Stagger Percent** - This compares the percent evaluation to the (Stagger tick damage / Current Player HP).
+**Stagger Tick Percent** - Returns `(Stagger tick / Current Maximum HP)`.
+
+  ```
+ # Purify stagger once stagger tick percent goes over 2.2%
+ actions+=/purifying_brew,if=Stagger.pct>2.2
+  ```
+**Stagger Percent** - Returns `(Stagger pool / Current Maximum HP)`.
 
   ```
  # Purify stagger once stagger percent goes over 2.2%
- actions+=/purifying_brew,if=stagger.pct>2.2
+ actions+=/purifying_brew,if=Stagger.amounttotalpct>44
   ```
-5. **Stagger Amount** - This evaluates the current Stagger tick damage
+**Stagger Tick Amount** - Returns `Stagger tick`.
 
   ```
- # Purify stagger once stagger tick damage goes over 10,000 damage
- actions+=/purifying_brew,if=stagger.amount>10000
+ # Purify stagger once stagger tick goes over 10,000 damage
+ actions+=/purifying_brew,if=Stagger.amount>10000
   ```
-6. **Stagger Remains** - This evaluates the remaining duration from stagger
+**Stagger Amount** - Returns `Stagger pool`.
 
   ```
- # Purify stagger only if stagger remains more than 3 seconds
- actions+=/purifying_brew,if=stagger.remains>3
+ # Purify stagger once stagger pool goes over 10,000 damage
+ actions+=/purifying_brew,if=Stagger.amount_remains>200000
   ```
-7. **Stagger Amount Remains** - This evaluates the remaining amount of damage from stagger
+**Stagger Remains** - Returns remaining debuff duration of active debuff.
 
   ```
- # Purify stagger once there is 50,000 damage remaining on the stagger
- actions+=/purifying_brew,if=stagger.amount_remains<50000
+ # Purify stagger only if stagger debuff duration is greater than 3 seconds
+ actions+=/purifying_brew,if=Stagger.remains>3
   ```
-8. **Stagger Last Tick damage** - This evaluates the stagger damage done from the last n ticks.
+**Stagger Ticking** - Returns true if any stagger debuff is active.
 
   ```
- # Purify stagger if the last 3 stagger ticks did more than 10000 damage.
- actions+=/purifying_brew,if=stagger.last_tick_damage_3>10000
+ # Touch of Death if any stagger debuff exists on player
+ actions+=/touch_of_death,if=Stagger.ticking
   ```
-
 ## Options
 
-1. **Initial Chi** - This sets the Chi at the start of each iteration. It is advised that this is set no higher than 1 chi due to in-game chi gets set to 1 chi if you have more than 1 chi going into a fight. This requires whole numbers. Defaults to 1.
+**Initial Chi** - This sets the Chi at the start of each iteration. It is advised that this is set no higher than 1 chi due to in-game chi gets set to 1 chi if you have more than 1 chi going into a fight. This requires whole numbers. Defaults to 1.
 
 ```
 # Initial Chi is set to 1 chi
 monk.initial_chi=1
 ```
 
-2. **Memory of Lucid Dreams Proc Rate** - Sets the proc rate of Memory of Lucid Dreams Azerite Trait. Valid between 0 and 1. Defaults to 0.15 for 15%.
-
-```
-# Memory of Lucid Dreams Proc Chance is set to 15%
-monk.memory_of_lucid_dreams_proc_chance=0.15
-```
-
-3. **Expel Harm Effectiveness** - How much of the heal from Expel Harm gets utilized towards the damage calculation. Valid between 0 and 1. Defaults to 0.25 for 25%.
-
-```
-# Expel Harm Effectiveness is set to 85%
-monk.expel_harm_effectiveness=0.85
-```
-
-4. **Chi Burst Healing Targets** - How many targets you wish to evaluate Chi Burst healing. SimulationCraft does not handle area of effect healing all that well without having to add multiple dummy targets into the simulation. This can get very resource intensive. This will heal the player X number of times to simulate healing multiple people with the spell. This requires whole numbers. Defaults to 8.
-
-```
-# Chi Burst hits 20 targets
-monk.chi_burst_healing_targets=20
-```
-
-5. **Jadefire Stomp Uptime** - How much time is spent while fighting in the Jadefire Stomp ground effect. Valid between 0 and 1. Defaults to 1 for 100%.
-
-```
-# Jadefire Stomp Uptime is set to 85%
-monk.jadefire_stomp_uptime=0.85
-```
-
 # Reports
-We only document here non-obvious entries.
+We only document non-obvious entries.
