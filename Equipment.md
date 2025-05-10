@@ -218,13 +218,6 @@ By default, custom on-use effects on items will have a 20 second shared cooldown
  trinket1=soul_capacitor,id=124225,bonus_id=567,initial_cd=3.5
 ```
 
-### Random stats
-
-  * _suffix_ (default: "") can be used to specify a set of random stats. The exact stats will be inferred from the specified suffix, the item level and its quality. Acceptable values can be found in "sc\_item\_data.inc" or "sc\_item\_data\_ptr.inc" for PTR simulations, search for "rand\_suffix\_data". The suffix is the numeric identifier for the random suffix found in the data structure.
-```
- # Earthen Helmet of the Landslide
- head=earthen_helmet,ilevel=359,quality=epic,suffix=169
-```
 ### Crafted stats (Shadowlands)
 
 Shadowlands normally crafted items use a new way to convey which random secondary stats the item receives.
