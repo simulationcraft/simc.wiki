@@ -1,6 +1,42 @@
 _This documentation is a part of the [TCI](TextualConfigurationInterface) reference._
 
-**Is there an error? Something missing? Funky grammar? Do not hesitate to leave a comment.**
+**Is there an error? Something missing? Funky grammar? Do not hesitate to create an Issue or report it in the SimCMinMax Discord.**
+
+# Default Action Lists
+
+Most specializations provide two built-in action lists, a default action list maintained by the community for SimC and the Blizzard Assisted Combat (Single-Button Assist, One-Button Rotation).
+
+## Default
+
+Default APLs are provided if no actions are explicitly provided and Assisted Combat options are not provided. They are maintained as a part of SimC. No specific options to enable or disable this action list exist.
+
+Implementations may be found [here](https://github.com/simulationcraft/simc/tree/thewarwithin/engine/class_modules/apl).
+Current APLs may be found [here](https://github.com/simulationcraft/simc/tree/thewarwithin/ActionPriorityLists/default).
+
+## Assisted Combat
+
+Starting in 11.1.7, Blizzard provides Assisted Combat rotations, otherwise known as Single-Button Assist or One-Button Rotation. Note that each of these options are actor-scope, thus must occur after an actor is created (a line containing a class name e.g. `monk=Credger`).
+
+Do note that the conditions used are not all compatible with the SimC expression syntax, and require modification. Most changes are annotated as comments in saved SimC input files, HTML output, etc.
+
+Current APLs may be found [here](https://github.com/simulationcraft/simc/tree/thewarwithin/ActionPriorityLists/assisted_combat).
+
+### Enable Basic Assisted Combat APL
+```
+use_blizzard_action_list=1
+```
+
+### Enable Basic Cooldowns
+Not all cooldowns are used by default, thus we will provide additional cooldowns as necessary.
+```
+use_cds_with_blizzard_action_list=1
+```
+
+### One-Button Mode
+Enables the Global Cooldown penalty (GCD) inherent when using Assisted Combat in One-Button mode.
+```
+one_button_mode=1
+```
 
 # Behaviour
 Actions lists are priorities lists: periodically, Simulationcraft scans your character's actions list, starting with the first action (the highest priority ) and continuing until an available action is found, or to the end otherwise. Actions that are not possible at the moment (cooldown not ready, execute phase only, conditions not met) are just considered as not available and the applications jumps to the next one.
