@@ -55,11 +55,8 @@ spell_queue_window=400
 ### Print Full Action List
 Provides pseudo-expressions for all otherwise omitted Assisted Combat rules due to being implicit checks as a part of `action_t::ready()`.
 
-Requires the `save_profile_pre_init` sim-scope bool option, as the generated expressions are invalid and would otherwise never write to disk.
 Requires some combination of sim-scope or player-scope save options.
 ```
-save_profile_pre_init=1
-# ...
 save_full_blizzard_apl=1
 save_actions=filename.simc # example player-scope save option
 ```
