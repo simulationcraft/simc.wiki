@@ -38,6 +38,32 @@ Enables the Global Cooldown penalty (GCD) inherent when using Assisted Combat in
 one_button_mode=1
 ```
 
+### Enable Spell Queue
+Provides spell queuing behaviour to make action list a little more consistent with in game behaviour.
+
+May exhibit bugs or crashes.
+```
+enable_spell_queue=1
+```
+
+### Spell Queue Window
+Spell queue window used for `enable_spell_queue` option.
+```
+spell_queue_window=400
+```
+
+### Print Full Action List
+Provides pseudo-expressions for all otherwise omitted Assisted Combat rules due to being implicit checks as a part of `action_t::ready()`.
+
+Requires the `save_profile_pre_init` sim-scope bool option, as the generated expressions are invalid and would otherwise never write to disk.
+Requires some combination of sim-scope or player-scope save options.
+```
+save_profile_pre_init=1
+# ...
+save_full_blizzard_apl=1
+save_actions=filename.simc # example player-scope save option
+```
+
 # Behaviour
 Actions lists are priorities lists: periodically, Simulationcraft scans your character's actions list, starting with the first action (the highest priority ) and continuing until an available action is found, or to the end otherwise. Actions that are not possible at the moment (cooldown not ready, execute phase only, conditions not met) are just considered as not available and the applications jumps to the next one.
 
