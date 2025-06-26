@@ -254,6 +254,17 @@ Set bonuses have to be manually added, even if you have enough set pieces equipp
  set_bonus=tier17_4pc=1
 ```
 
+**(For sets that are enabled by non-spec conditions)** Some tier sets are enabled by non-class/spec conditions which are not necessarily known to the simulator at `set_bonus` option parsing time. To enable these sets, you must use the following syntax.
+```
+# Enable the TWW3 Felscarred Hero Talent tier set.
+set_bonus=name=thewarwithin_season_3,pc=2,hero_tree=felscarred,enable=1
+```
+Valid `name` and `pc` parameters are required for parsing to succeed, using the same names as used by the previous `set_bonus` option.
+
+Parameters of name `hero_tree` and `spec` are optional, controlling the selected `hero_tree` and `spec` respectively.
+
+An optional parameter `enable` also exists, which defaults to `0`. Additonally, providing an un-named `1` or `0` parameter can enable or disable sets.
+
 # Item Data Importation
 When automatically importing items data (see the [importing stats through ID](#Importing_stats_through_ID.md) section), the application will sequentially query multiple sources until one of them successfully returns the stats. (For more information on how item import interacts with caching, see [Cache Control](CacheControl).)
 
