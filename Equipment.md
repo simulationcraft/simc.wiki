@@ -254,9 +254,15 @@ Set bonuses have to be manually added, even if you have enough set pieces equipp
  set_bonus=tier17_4pc=1
 ```
 
-**(For sets that are enabled by non-spec conditions)** Some tier sets are enabled by non-class/spec conditions which are not necessarily known to the simulator at `set_bonus` option parsing time. To enable these sets, you must use the following syntax.
+**(For sets that are enabled by non-spec conditions)** Some tier sets are enabled by non-class/spec conditions which are not necessarily known to the simulator at `set_bonus` option parsing time. To enable these sets, you must use one of the following syntax.
 ```
-# Enable the TWW3 Felscarred Hero Talent tier set.
+# Enable the TWW3 Felscarred Hero Talent tier set 2pc bonus using shorthand syntax.
+set_bonus=tww3_felscarred_2pc=1
+```
+For the shorthand syntax, only single word tier such as `tww3` will work. Multi-word tiers such as `tww3_sotv` (for shard of the void set) must use the verbose syntax.
+
+```
+# Enable the TWW3 Felscarred Hero Talent tier set 2pc bonus using verbose syntax.
 set_bonus=name=thewarwithin_season_3,pc=2,hero_tree=felscarred,enable=1
 ```
 Valid `name` and `pc` parameters are required for parsing to succeed, using the same names as used by the previous `set_bonus` option.
