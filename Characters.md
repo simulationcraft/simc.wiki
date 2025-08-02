@@ -206,7 +206,14 @@ class_talents=19979:1/20024:1/shadowfiend:1/improved_shadowfiend:1/mindbender:1/
 # Manually defined spec talents example
 spec_talents=mind_flay:1/vampiric_touch:1/devouring_plague:1/mind_sear:1/misery:1/fortress_of_the_mind:2/vampiric_insight:1/shadowy_apparitions:1/void_eruption:1/monomania:1/auspicious_spirits:1/hungering_void:1/ancient_madness:1/damnation:1/void_touched:2/void_torrent:1/shadow_crash:1/malediction:1/mental_fortitude:2/insidious_ire:2/sanguine_teachings:3/mind_devourer:2
 ```
-  * **hero_talents** (scope: current character; default: "") is the new hero talent construct starting with The War Within.
+  * **hero_talents** (scope: current character; default: "") is the new hero talent construct starting with The War Within. You can also pass the tokenized name of the hero tree to enable all talents in that hero tree, including both talents of all choice nodes.
+```
+# Manually defined hero talents example
+hero_talents=thriving_growth:1/implant:1
+
+# Enabling all hero talents of a tree
+hero_talents=keeper_of_the_grove
+```
 
 ## Optional
   * **name** (scope: current character; default: "") is the character name to be displayed in reports and logs.
