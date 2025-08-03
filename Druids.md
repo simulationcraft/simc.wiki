@@ -11,6 +11,8 @@
 
 * **druid.initial_orbit_breaker_stacks** (default: random value between 0 and 30) Set the initial stacks of the Orbit Breaker talent.
 
+* **druid.disable_ready_trigger** (default: 0) Disable ready trigger and use default ready pollings. *Currently only Feral Druids default to ready trigger.*
+
 * **druid.adaptive_swarm_melee_targets** (default: 7) The number of friendly melee players.
 
 * **druid.adaptive_swarm_ranged_targets** (default: 12) The number of friendly ranged players.
