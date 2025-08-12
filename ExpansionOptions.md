@@ -21,6 +21,12 @@ All options are player scoped unless otherwise noted.
 | Option                                                          | Default | Range | Notes |
 | --------------------------------------------------------------- | ------- | ----- | ----- |
 
+### Season 3 Items
+
+| Option | Default | Range | Notes |
+| --- | --- | --- | --- |
+| thewarwithin.incorporeal_essence_gorger_ethereal | 0 | 0 or 1 | Forces the target type to be Ethereal to force proc of highest secondary stat instead of lowest (default) |
+
 ### Season 2 Items
 
 | Option                                                      | Default | Range | Notes |
