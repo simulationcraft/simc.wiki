@@ -17,9 +17,7 @@ All options are player scoped unless otherwise noted.
 | thewarwithin.binding_of_binding_ally_trigger_chance | 0.8 | 0 - 1 | Chance you will trigger the buff on an ally
 
 ### Consumables / Enchants
-
-| Option                                                          | Default | Range | Notes |
-| --------------------------------------------------------------- | ------- | ----- | ----- |
+N/A
 
 ### Season 3 Items
 
