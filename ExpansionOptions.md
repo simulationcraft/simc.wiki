@@ -24,6 +24,7 @@ N/A
 | Option | Default | Range | Notes |
 | --- | --- | --- | --- |
 | thewarwithin.incorporeal_essence_gorger_ethereal | 0 | 0 or 1 | Forces the target type to be Ethereal to force proc of highest secondary stat instead of lowest (default) |
+| thewarwithin.astral_antenna_miss_chance | 0 | 0.0 - 1.0 | Chance to miss the astral antenna orb due to movement 
 
 ### Season 2 Items
 
