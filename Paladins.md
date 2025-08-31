@@ -41,15 +41,6 @@ actions.hammer_of_light+=/shield_of_the_righteous,if=hpg_to_2dawn=4
 
 `judgment_holy_power` (Protection only) returns the current amount of Holy Power Judgment would give, depending on available Buffs (Avenging Wrath with Sanctified Wrath, Bastion of Light)
 
-
-## Blessed Hammer strikes
-Blessed Hammer can hit multiple times depending on the size of the target in-game. To reproduce that behavior, the blessed_hammer action has a `strikes` option (float, default: 2, min: 1, max: 10) that can be used to specified the number of time each cast will hit each target.
-If the number has decimals, they will be used as a chance to generate an extra strike for every blessed hammer cast.
-```
-# Hit every enemy 3 times per blessed hammer cast
-actions+=/blessed_hammer,strikes=3
-```
-
 ## Consecration Precombat time
 When Consecration is included in the precombat APL, the spell will be used with a special behaviour based on the precombat_time option given to it (default: 2s). The ground aoe's start time will be delayed by 1s to simulate the time the boss takes to run into it. Its duration and cooldown will also be adjusted accordingly.
 >Negative values will be handled the same way as some users may find it more intuitive (-3 is 3s before combat starts). The absolute value has to be lower than consecration's total duration, and higher than the player's based gcd duration (1.5s).
@@ -98,6 +89,9 @@ If you do not specify a target for the `holy_armaments` cast, it will always cas
 `max_dg_heal_targets` (0-5, default 5) - Maximum amount of targets to heal with Lightsmith's Divine Guidance. Will affect the amount of damage Divine Guidance does. Set to 0 (in tandem with `min_dg_heal_targets`) to simulate a Training Dummy scenario. Set to 1 to simulate a solo-scenario within a multi actor environment.
 
 `fake_solidarity` (0-1, default 1) - When set to 0, Solidarity will behave like usual (Try to give a DPS a Weapon and a Tank a Bulwark - If it's a single actor Sim, Solidarity will do nothing). When set to 1, Solidarity will no longer give another player an Armament, but will only give the Paladin (or the target, if specified) an Armament and give the Paladin a new buff, `fake_solidarity`, which stacks asynchronously and increases Sacred Weapon damage by 100% per stack, to approximate it's gain without a multi actor Sim. This does not affect Holy Bulwark Absorb.
+
+`blessed_hammer_strikes` (1-3, default 2) - Blessed Hammer can hit multiple times depending on the size of the target in-game. To reproduce that behavior, this player-scoped option can be used to specify the number of time each cast will hit each target.
+If the number has decimals, they will be used as a chance to generate an extra strike for every blessed hammer cast.
 
 
 # Reports
