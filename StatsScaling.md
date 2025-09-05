@@ -140,6 +140,8 @@ Simulationcraft can produce plots showing the dps versus the stats of your choic
  dps_plot_iterations=20000
 ```
 
+* **dps_plot_display_delta** (scope: global; default: 0) when set will display the difference between current step's DPS vs the last step's DPS.
+
 # Reforge plots
 Simulationcraft can produce csv data you can use with Office or GNUPlot to study the relations between two or more stats. It also produces 2d charts for computations with two stats.
 
