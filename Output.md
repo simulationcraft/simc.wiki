@@ -58,6 +58,8 @@ Note: the standard output mentioned on this page is the console output, not your
 ```
  report_pets_separately=1
 ```
+  * **full_damage_sources_chart** (scope: global; default: 0), when set will make the player "Damage Sources" chart in the HTML report display a data point for every damage sources, instead of the default behavior which is to only report the combined "top level" damage sources (the entries listed in the abilities table at the left-most position without any indentation, which all child damage sources accumulated in).
+
   * **buff_uptime_timeline** (scope: global; default: 1), when set, will record uptime timelines of all non-constant buffs. This will be reported to the buff's JSON output as `"stack_uptime"`. If used in conjunctions with `report_details=1` the HTML report will display the buff uptime timeline chart in the details pane of each buff.
   * **buff_stack_uptime_timeline** (scope: global; default: 1), when set in conjunction with `buff_uptime_timeline=1`, will record uptime timelines as above but multiply the value by their current stack. This will be reported in the same manner as above.
 
