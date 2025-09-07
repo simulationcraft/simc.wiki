@@ -324,7 +324,7 @@ actions+=/wait_until_ready,sec=0.5
 
 ## Resources
 * _pool\_resource_ will force the application to stop processing the actions list while the resource is restored. By default, the primary resource of the spec is pooled. 
-    1. _wait_ (default: 0.5) is the time, in seconds, to wait. It is advised to keep this value low so that the resource pooling will only occur as long as the application reaches this very action and as its conditions are satisfied.
+    1. _wait_ (default: 0.251) is the time, in seconds, to wait. It is advised to keep this value low so that the resource pooling will only occur as long as the application reaches this very action and as its conditions are satisfied.
     1. _for\_next_ (default: 0), when different from 0, will force the application to wait until the player has enough resources for the following action in list. If the following action already satisfies its resource criteria or if it is made unavailable for other reasons than resource starvation (cooldown for example), then _pool\_resource_ will be ignored.
     1. _extra\_amount_ (default: 0), **must** be used with _for\_next_ parameter. When different from 0, it will require an additional amount of resource to be generated (in addition to the cost of the next action).
 
