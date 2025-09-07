@@ -116,7 +116,8 @@ Simulationcraft can produce plots showing the dps versus the stats of your choic
 ```
   Each stat can optionally be followed by `:<value` to override the starting stat amount. Override will only apply during plots of that stat, and plots of any other stat will use the baseline amount of the previously overridden stat.
 ```
-# Start haste plot at 0 rating with rest of stats baseline. Then plot crit starting at 1000 with rest of stats (including haste) at baseline
+# Start haste plot at 0 rating with rest of stats baseline.
+# Then plot crit starting at 1000 with rest of stats (including haste) at baseline.
  dps_plot_stat=haste:0,crit:1000
 ```
 
