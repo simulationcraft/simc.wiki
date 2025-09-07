@@ -114,10 +114,15 @@ Simulationcraft can produce plots showing the dps versus the stats of your choic
 ```
  dps_plot_stat=haste,crit_rating,mastery
 ```
+  Each stat can optionally be followed by `:<value` to override the starting stat amount. Override will only apply during plots of that stat, and plots of any other stat will use the baseline amount of the previously overridden stat.
+```
+# Start haste plot at 0 rating with rest of stats baseline. Then plot crit starting at 1000 with rest of stats (including haste) at baseline
+ dps_plot_stat=haste:0,crit:1000
+```
 
   * **dps\_plot\_points** (scope: global; default: 20) is the number of points to use to create the graph. Simulationcraft will have to do a run for every point, so the computation time will directly increase with this setting. If you specify an even number, it will be automatically incremented so that a point is always displayed for the baseline run (current stat value, delta being zero).
 
-  * **dps\_plot\_step** (scope: global; default: 160.0) is the delta between two points of the graph. The deltas on the horizontal axis will be within the `[-points * steps / 2 ; +points * steps / 2]` interval.
+  * **dps\_plot\_step** (scope: global; default: variable) is the delta between two points of the graph. The deltas on the horizontal axis will be within the `[-points * steps / 2 ; +points * steps / 2]` interval. When a single stat is specified in `dps_plot_stat`, the default value will be 0.5% worth of that stat's ratings at maximum level. When multiple stats are specified, or a non-rating stat is specified, the default value will be 0.5% worth of haste rating at maximum level.
 ```
  #The following example will compute 20 points for crit deltas between -300 and +300.
  dps_plot_stat=crit
