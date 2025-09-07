@@ -146,6 +146,8 @@ Simulationcraft can produce plots showing the dps versus the stats of your choic
  dps_plot_iterations=20000
 ```
 
+  * **dps_plot_target_error** (scope: global; default: variable) is the target error to run each plot step at. By default it will match the target error of the baseline profile.
+
 * **dps_plot_display_delta** (scope: global; default: 0) when set will display the difference between current step's DPS vs the last step's DPS.
 
 # Reforge plots
