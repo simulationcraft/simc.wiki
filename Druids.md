@@ -20,7 +20,7 @@ where each entry (delimited by `,`) is in the form `#` or `#-#` to indicate how 
 #To start with 4x swarms of 1, 1, 2, 3 stacks:
 druid.adaptive_swarm_prepull_targets=1,1,2,3
 
-To start with 3x swarms of randomly 1-5 stacks:
+#To start with 3x swarms of random 1-5 stacks:
 druid.adaptive_swarm_prepull_targets=1-5,1-5,1-5
 ```
 
