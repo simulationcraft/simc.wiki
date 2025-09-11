@@ -13,6 +13,17 @@
 
 * **druid.disable_ready_trigger** (default: 0) Disable ready trigger and use default ready pollings. *Currently only Feral Druids default to ready trigger.*
 
+* **druid.adaptive_swarm_prepull_targets** (default: none ) Setup prepull healing swarms. Syntax is `<min#>[-<max#>][,...]`
+where each entry (delimited by `,`) is in the form `#` or `#-#` to indicate how many stacks of healing swarm a target starts with. The second format will randomize the stacks between `min#` and `max#`. Each swarm will be applied to a random target and have random duration remaining.
+
+```
+#To start with 4x swarms of 1, 1, 2, 3 stacks:
+druid.adaptive_swarm_prepull_targets=1,1,2,3
+
+To start with 3x swarms of randomly 1-5 stacks:
+druid.adaptive_swarm_prepull_targets=1-5,1-5,1-5
+```
+
 * **druid.adaptive_swarm_melee_targets** (default: 7) The number of friendly melee players.
 
 * **druid.adaptive_swarm_ranged_targets** (default: 12) The number of friendly ranged players.
