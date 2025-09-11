@@ -137,6 +137,6 @@ A successful simulation will result in the CLI executable returning an exit code
 * `30`: Invalid APL argument, the Action Priority List for a player could not be successfully parsed
 * `40`: Initialization error, issue while setting up the sim, a player, an action, or a buff
 * `50`: Iteration error, issue while running the simulation
-* `51`: Simulation stuck, too many events being created at one time while running the simulation, potentially caused by an infinite loop
+* `51`: Simulation stuck, too many events being created at once, potentially indicates an infinite loop
 * `60`: Network/File error, could not successfully download data from external sources
 * `61`: Report out error, could not successfully print the report to the console, JSON, HTML, or profile
