@@ -129,14 +129,14 @@ Note: the standard output mentioned on this page is the console output, not your
 
 A successful simulation will result in the CLI executable returning an exit code of `0`. To assist in debugging, abnormal termination will display an error message to the console as well as returning one of the following exit codes, depending on the nature of the issue that caused the termination:
 * ` 1`: General termination, reason unknown or not properly captured by a more specific code
-* `10`: Invalid sim-scope argument, an issue with an option that applies to the entire sim
-* `11`: Invalid fight style, one of the players does not support the desired fight style and the resulting sim will give incorrect information
-* `20`: Invalid player-scope argument, an issue with an option that applies to a specific player
-* `21`: Invalid talent string, a talent string (`talents=`, `class_talents=`, `spec_talents=`, `hero_talents=`) has an error
-* `22`: Invalid item string, an item string (`<slot>=<name>,<id>,...`) has an error
 * `30`: Invalid APL argument, the Action Priority List for a player could not be successfully parsed
 * `40`: Initialization error, issue while setting up the sim, a player, an action, or a buff
 * `50`: Iteration error, issue while running the simulation
 * `51`: Simulation stuck, too many events being created at once, potentially indicates an infinite loop
 * `60`: Network/file error, could not successfully access data from external sources
 * `61`: Report out error, could not successfully print the report to the console, JSON, HTML, or profile
+* `70`: Invalid sim-scope argument, an issue with an option that applies to the entire sim
+* `71`: Invalid fight style, one of the players does not support the desired fight style and the resulting sim will give incorrect information
+* `80`: Invalid player-scope argument, an issue with an option that applies to a specific player
+* `81`: Invalid talent string, a talent string (`talents=`, `class_talents=`, `spec_talents=`, `hero_talents=`) has an error
+* `82`: Invalid item string, an item string (`<slot>=<name>,<id>,...`) has an error
