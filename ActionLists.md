@@ -358,6 +358,7 @@ The following operations also require the _value_ to be set:
     1. _min_ performs the min operation on current value and _value_ and sets the current value to the result.
     1. _max_ performs the max operation on current value and _value_ and sets the current value to the result.
     1. _setif_ Requires the additional parameter _value\_else_. If _condition_ evaluates to a non-zero value then sets current value to _value_. Else if _value_ evaluates to 0 then sets current value to _value\_else_
+    1. _report_ report changes to the value of the variable as an entry in the Sample Sequence Table in the APL section of the HTML report.
 * _delay_ is the delay (simulation time) before the variable action can be executed again.
 * _if_ allows [Conditional expressions](Conditional-expressions) to control execution of the variable action.
 * **apl_variable** (scope: current character) is an option that can be used to override the _default_ value of an APL variable.
