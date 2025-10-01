@@ -55,7 +55,7 @@ actions.precombat=consecration,precombat_time=3
 ```
 For each Holy Power ability cast, your next Consecration deals x damage or healing immediately, split across all enemies and allies.
 ```
-Since this ability shares its value between damage and healing, the default implementation for SimCraft is to always heal the Paladin to have a more realistic scenario. The actual implementation tries to mirror what is happening ingame. It will always prefer to heal injured targets before it tries to deal damage. If it heals a total amount of 5 targets, it will deal 0 damage. By default, it will always heal the Paladin, even when the paladin has maximum life.
+Since this ability shares its value between damage and healing, the default implementation for SimCraft is to always heal the Paladin to have a more realistic scenario. The actual implementation tries to mirror what is happening ingame. It will always prefer to heal injured targets before it tries to deal damage. If it heals a total amount of 5 targets, it will deal 0 damage. Only if there is no injured target available will Divine Guidance deal full damage, otherwise it will always try to heal the injured targets first (Which also include pets)
 
 With 0 targets to heal and 1 enemy, the ability will deal 100% damage.
 
