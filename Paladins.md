@@ -95,6 +95,8 @@ If you do not specify a target for the `holy_armaments` cast, it will always cas
 `blessed_hammer_strikes` (1-3, default 2) - Blessed Hammer can hit multiple times depending on the size of the target in-game. To reproduce that behavior, this player-scoped option can be used to specify the number of time each cast will hit each target.
 If the number has decimals, they will be used as a chance to generate an extra strike for every blessed hammer cast.
 
+`starting_armament` (sacred_weapon, holy_bulwark) - Defines the Holy Armament with which Lightsmith starts the fight. If the option is not set, it defaults to Sacred Weapon. If it is set to something else that is undefined, it starts with a random weapon (50% Sacred Weapon, 50% Holy Bulwark)
+
 
 # Reports
 We only document here non-obvious entries.
