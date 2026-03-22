@@ -13,6 +13,7 @@ Note that expansion-specific options may disappear from Simulationcraft versions
 | midnight.crucible_of_erratic_energies_violence | 0 | 0 or 1 | Enable the Violence protocol for Crucible of Erratic Energies. When enabled, the trinket procs at its full RPPM.|
 | midnight.crucible_of_erratic_energies_sustenance | 0 | 0 or 1 | Enable the Sustenance protocol for Crucible of Erratic Energies. When enabled, the crit buff duration is doubled. |
 | midnight.crucible_of_erratic_energies_predation | 0 | 0 or 1 | Enable the Predation protocol for Crucible of Erratic Energies. When enabled, the crit rating provided by the buff is increased. |
+| midnight.vessel_of_tortured_souls_miss_chance | 0.6 | 0.0 - 1.0 | Chance that you will miss grabbing an orb that spawns. |
 
 ## The War Within
 All options are player scoped unless otherwise noted.
