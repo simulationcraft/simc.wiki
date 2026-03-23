@@ -86,7 +86,7 @@ Stats scaling allows you to calculate the weight of every stat, reflecting its i
 
 ## Using the scale factors to compare items
 
-  * Below the table are two links, one to [Wowhead (sample)](http://www.wowhead.com/?items&filter=ub=1;gm=3;gb=1;rf=1;minle=346;wt=20:21:77:117:119:96:103:170:32;wtv=2.6373:1.2115:1.1952:1.5543:1.4658:1.5130:1.0993:1.3631:5.0913;) and another one to [GuildOx (sample)](http://www.guildox.com/wr.asp?usr=&ser=&grp=www&Cla=1024&F=H&Int=3.2213&Spi=2.2387&spd=2.4038&mhit=2.2286&mcr=0.9007&mh=1.7434&Mr=1.1686&Ver=6). If you click on the wowhead link, you will find yourself with a webpage like the one below. As you can see, the items are sorted according to their stats weighting. You can check the options to see that reforging is automatically performed to get the best possible stats, and that the best possible gem combos, taking into account the gemming bonus, have been added to the items.
+  * Below the table is a link to [Wowhead (sample)](http://www.wowhead.com/?items&filter=ub=1;gm=3;gb=1;rf=1;minle=346;wt=20:21:77:117:119:96:103:170:32;wtv=2.6373:1.2115:1.1952:1.5543:1.4658:1.5130:1.0993:1.3631:5.0913;). If you click on the wowhead link, you will find yourself with a webpage like the one below. As you can see, the items are sorted according to their stats weighting. You can check the options to see that reforging is automatically performed to get the best possible stats, and that the best possible gem combos, taking into account the gemming bonus, have been added to the items.
 
 > ![http://www.simulationcraft.org/images/wiki/wowhead.png](http://www.simulationcraft.org/images/wiki/wowhead.png)
 
