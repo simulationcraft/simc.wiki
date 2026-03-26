@@ -14,6 +14,9 @@ Note that expansion-specific options may disappear from Simulationcraft versions
 | midnight.crucible_of_erratic_energies_sustenance | 0 | 0 or 1 | Enable the Sustenance protocol for Crucible of Erratic Energies. When enabled, the crit buff duration is doubled. |
 | midnight.crucible_of_erratic_energies_predation | 0 | 0 or 1 | Enable the Predation protocol for Crucible of Erratic Energies. When enabled, the crit rating provided by the buff is increased. |
 | midnight.vessel_of_tortured_souls_miss_chance | 0.6 | 0.0 - 1.0 | Chance that you will miss grabbing an orb that spawns. |
+| midnight.arcanoweave_trappings_uptime                 | 0.7     | 0 - 1   | Percent uptime for arcanoweave trappings |
+| midnight.arcanoweave_trappings_update_interval        | 10s     | 1s - 9999s | How often the sim will reroll if the buff is up or down |
+| midnight.arcanoweave_trappings_update_interval_stddev | 2.5s    | 1s - 9999s | Stddev of the update interval reroll |
 
 ## The War Within
 All options are player scoped unless otherwise noted.
