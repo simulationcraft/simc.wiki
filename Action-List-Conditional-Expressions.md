@@ -41,6 +41,7 @@ Here is the full list of operators in Simulationcraft, in order from highest to 
 * Addition and subtraction: `+` `-`
 * Max and min: `<?` `>?`
 * Comparison operators: `=` `!=` `<` `<=` `>` `>=` `~` `!~`
+* Floating point comparisons: `~=` `~!=` `~<` `~<=` `~>` `~>=`
 * Logical AND: `&`
 * Logical XOR: `^`
 * Logical OR: `|`
@@ -65,6 +66,10 @@ All Simulationcraft expressions evaluate to double-precision floating-point numb
 * `=` is the equality operator: `x=y` evaluates to `1` if `x` is equal to `y`, and `0` if they are not equal.
 * `!=` is the inequality operator: `x!=y` evaluates to `1` if `x` is not equal to `y`, and `0` if they are equal.
 * `<` `<=` `>` `>=` are the relational operators: these should be self-explanatory given the above.
+
+Floating point comparison require a tolerance due to the nature of floating points. A prefix of `~` denotes a floating point comparison. The default tolerance is `1e-9`.
+
+* `~=` tests for equality, `~!=` tests for inequality, and so on for all the comparison operators given above.
 
 ### Logical operators
 Logical operators work with truth values. Zero is the same as false; any nonzero value is considered truthy.
