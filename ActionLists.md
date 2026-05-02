@@ -563,6 +563,13 @@ actions+=/combustion,use_while_casting=1,if=action.pyroblast.executing&action.py
 
 Note that `use_while_casting=1` does not imply `use_off_gcd=1`.
 
+Actions following an off-GCD action are assumed to happen simultaneous with no delay, as if they were all macro'd in-game. It's possible to force a queue lag similar to normal on-GCD actions with `add_queue_lag (default: 0). This **ONLY** works for off-GCD actions; it has no effect on normal on-GCD actions.
+
+```
+# Wait for the standard queue lag after casting combustion before casting the next spell
+actions+=/combustion,add_queue_lag=1
+```
+
 ## Tweaking out the flight speed
 * _travel\_speed_ (default: _ingame flight speed_) is the flight speed, in yards per second, of the spell (a fireball for example).
 ```
