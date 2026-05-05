@@ -52,15 +52,6 @@ Spell queue window used for `enable_spell_queue` option.
 spell_queue_window=400
 ```
 
-### Print Full Action List
-Provides pseudo-expressions for all otherwise omitted Assisted Combat rules due to being implicit checks as a part of `action_t::ready()`.
-
-Requires some combination of sim-scope or player-scope save options.
-```
-save_full_blizzard_apl=1
-save_actions=filename.simc # example player-scope save option
-```
-
 # Additional Action Lists
 Multiple action lists can be defined with `actions.<list_name>`. This mostly helps with readability by creating sub-action lists. A sample 'cooldown' action list is below:
 ```
