@@ -13,8 +13,7 @@ _This section is a part of the [TCI](TextualConfigurationInterface) reference._
 - **wounded_quarry_chance_vengeance** (0.0–1.0, default: 0.3): Chance for Wounded Quarry to shatter a Lesser Soul Fragment for Vengeance.
 - **wounded_quarry_chance_havoc** (0.0–1.0, default: 0.1): Chance for Wounded Quarry to shatter a Lesser Soul Fragment for Havoc.
 - **felblade_lockout_from_vengeful_retreat** (0.0–1.0, default: 0.6): How many seconds that Vengeful Retreat locks out Felblade.
-- **void_metamorphosis_initial_drain** (0.0-100.0, default: 10.0): Base value for Void Metamorphosis Fury drain.
-- **void_metamorphosis_drain_per_stack** (0.0-100.0, default: 0.012): How much to increase Void Metamorphosis Fury drain per tick.
+- **entropy_starting_souls** (-1-50, default: -1): How many souls to start the first combat in the sim with.
 
 ## Expressions
 
