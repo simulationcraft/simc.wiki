@@ -84,14 +84,6 @@ Stats scaling allows you to calculate the weight of every stat, reflecting its i
 
   * On the first line, the strength has a 2.65 scale factor: it means that you will gain 2.65 dps for every point of strength you gain. On the second line are the **normalized** scale factors: all scale factors are expressed as fractions of your primary stat's scale factor. Here, it means that every scale factor has been divided by 2.65 so that strength is now 1.0. It allows you to easily compare strength with other stats.
 
-## Using the scale factors to compare items
-
-  * Below the table is a link to [Wowhead (sample)](http://www.wowhead.com/?items&filter=ub=1;gm=3;gb=1;rf=1;minle=346;wt=20:21:77:117:119:96:103:170:32;wtv=2.6373:1.2115:1.1952:1.5543:1.4658:1.5130:1.0993:1.3631:5.0913;). If you click on the wowhead link, you will find yourself with a webpage like the one below. As you can see, the items are sorted according to their stats weighting. You can check the options to see that reforging is automatically performed to get the best possible stats, and that the best possible gem combos, taking into account the gemming bonus, have been added to the items.
-
-> ![http://www.simulationcraft.org/images/wiki/wowhead.png](http://www.simulationcraft.org/images/wiki/wowhead.png)
-
-  * **Beware!** Anytime you change a piece of equipment, your scale factors change slightly. As a result, you should try to recompute scale factors often.
-
 # Tips and tricks
 Here are some nice tips and tricks you can try out.
 
