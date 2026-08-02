@@ -17,6 +17,7 @@ Note that expansion-specific options may disappear from Simulationcraft versions
 | midnight.arcanoweave_trappings_uptime                 | 0.7     | 0 - 1   | Percent uptime for arcanoweave trappings |
 | midnight.arcanoweave_trappings_update_interval        | 10s     | 1s - 9999s | How often the sim will reroll if the buff is up or down |
 | midnight.arcanoweave_trappings_update_interval_stddev | 2.5s    | 1s - 9999s | Stddev of the update interval reroll |
+| midnight.lightspire_core_duration_multiplier          | 0.5     | 0 - 1   | Duration multiplier for the Light's Blessing buff from Lightspire Core. |
 
 ## The War Within
 All options are player scoped unless otherwise noted.
