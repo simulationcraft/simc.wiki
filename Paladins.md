@@ -55,6 +55,8 @@ actions.precombat=consecration,precombat_time=3
 ```
 For each Holy Power ability cast, your next Consecration deals x damage or healing immediately, split across all enemies and allies.
 ```
+**As of 12.1, Divine Guidance has been updated to no longer prefer to heal. Will keep this here to maybe show how weird it had been.**
+
 Since this ability shares its value between damage and healing, the default implementation for SimCraft is to always heal the Paladin to have a more realistic scenario. The actual implementation tries to mirror what is happening ingame. It will always prefer to heal injured targets before it tries to deal damage. If it heals a total amount of 5 targets, it will deal 0 damage. Only if there is no injured target available will Divine Guidance deal full damage, otherwise it will always try to heal the injured targets first (Which also include pets)
 
 With 0 targets to heal and 1 enemy, the ability will deal 100% damage.
@@ -69,8 +71,6 @@ With 1 target to heal and 20 enemies, the ability will heal 20% and deal 80% dam
 
 With 5 targets to heal and 1 enemy, the ability will heal 100% and deal no damage.
 
-To simulate different scenarios, player-scoped options have been introduced to alter this behaviour (see [#player-scoped-options](https://github.com/simulationcraft/simc/wiki/Paladins#player-scoped-options) )
-
 ### Holy Armament management
 Three new variables have been introduced to handle Holy Armament handling. Holy Armaments can only be cast by using the action `holy_armaments`, which will always alternate between Holy Bulwark and Sacred Weapon, starting with Holy Bulwark)
 See [#custom-paladin-expressions](https://github.com/simulationcraft/simc/wiki/Paladins#custom-paladin-expressions)
@@ -84,10 +84,6 @@ actions.standard+=/holy_armaments,if=next_armament=sacred_weapon&(!buff.sacred_w
 If you do not specify a target for the `holy_armaments` cast, it will always cast on the Paladin. Solidarity will then choose a "random" target (Which will be the closest DPS in game for Sacred Weapon, first and foremost), which will only be correctly reflected in Sims if you choose to do a multi actor sim with at least two actors. For fair comparisons, this actor should be a DPS role, so Solidarity will always choose the DPS, instead of maybe other Tanks. Solidarity will choose a "random" target once (picks the first DPS > Healer > Tank they find introduced into the Sim) and continue to "randomly" use their Sacred Weapon onto them.
 
 ## Player-scoped Options
-`min_dg_heal_targets` (0-5, default 1) - Minimum amount of targets to heal with Lightsmith's Divine Guidance. Will affect the amount of damage Divine Guidance does. Set to 0 (in tandem with `max_dg_heal_targets`) to simulate a Training Dummy scenario. Set to 5 to always have it heal instead of dealing damage.
-
-`max_dg_heal_targets` (0-5, default 5) - Maximum amount of targets to heal with Lightsmith's Divine Guidance. Will affect the amount of damage Divine Guidance does. Set to 0 (in tandem with `min_dg_heal_targets`) to simulate a Training Dummy scenario. Set to 1 to simulate a solo-scenario within a multi actor environment.
-
 `fake_solidarity` (0-1, default 1) - When set to 0, Solidarity will behave like usual (Try to give a DPS a Weapon and a Tank a Bulwark - If it's a single actor Sim, Solidarity will do nothing). When set to 1, Solidarity will no longer give another player an Armament, but will only give the Paladin (or the target, if specified) an Armament and give the Paladin a new buff, `fake_solidarity`, which stacks asynchronously and increases Sacred Weapon damage by 100% per stack, to approximate it's gain without a multi actor Sim. This does not affect Holy Bulwark Absorb.
 
 `ror_bulwark_additional_proc_chance` (0-1, default 0.3) - Reflection of Radiance adheres to `fake_solidarity`, too, and triggers more often with fake armaments out. While Sacred Weapon will always have 100% more chance to trigger with each additional weapon out, Bulwark Absorbs will only partially increase in chance, since damage taken on the Tank will be more often than on the group.
