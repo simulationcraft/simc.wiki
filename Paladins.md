@@ -86,7 +86,11 @@ If you do not specify a target for the `holy_armaments` cast, it will always cas
 ## Player-scoped Options
 `fake_solidarity` (0-1, default 1) - When set to 0, Solidarity will behave like usual (Try to give a DPS a Weapon and a Tank a Bulwark - If it's a single actor Sim, Solidarity will do nothing). When set to 1, Solidarity will no longer give another player an Armament, but will only give the Paladin (or the target, if specified) an Armament and give the Paladin a new buff, `fake_solidarity`, which stacks asynchronously and increases Sacred Weapon damage by 100% per stack, to approximate it's gain without a multi actor Sim. This does not affect Holy Bulwark Absorb.
 
-`ror_bulwark_additional_proc_chance` (0-1, default 0.3) - Reflection of Radiance adheres to `fake_solidarity`, too, and triggers more often with fake armaments out. While Sacred Weapon will always have 100% more chance to trigger with each additional weapon out, Bulwark Absorbs will only partially increase in chance, since damage taken on the Tank will be more often than on the group.
+`reflection_of_radiance_proc_chance_sacred_weapon` (0-1, default 0.1) - Reflection of Radiance's proc chance when any damage execute event triggers for Sacred Weapon. Will have exponentially increased proc chance for every Sacred Weapon that is currently out.
+
+`reflection_of_radiance_proc_chance_holy_bulwark` (0-1, default 0.2) - Reflection of Radiance's proc chance when any absorb event for Holy Bulwark triggers. Will never trigger if the Absorb does not get used (E.g. Dungeon Slice). Will have exponentially increased proc chance for every Holy Bulwark that is currently out.
+
+`ror_bulwark_additional_proc_chance` (0-1, default 1.0) - Reflection of Radiance adheres to `fake_solidarity`, too, and triggers more often with fake armaments out. While Sacred Weapon will always have 100% more chance to trigger with each additional weapon out, Bulwark Absorbs will only partially increase in chance, since damage taken on the Tank will be more often than on the group.
 
 `blessed_hammer_strikes` (1-3, default 2) - Blessed Hammer can hit multiple times depending on the size of the target in-game. To reproduce that behavior, this player-scoped option can be used to specify the number of time each cast will hit each target.
 If the number has decimals, they will be used as a chance to generate an extra strike for every blessed hammer cast.
